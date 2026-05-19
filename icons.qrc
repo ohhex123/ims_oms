@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Images/historyData.jpg</file>
+        <file>Images/historyData.png</file>
+        <file>Images/logo.png</file>
+        <file>Images/MainWindow.png</file>
+        <file>Images/runContral.jpg</file>
+        <file>Images/runLog.jpg</file>
+        <file>Images/stateData.png</file>
+        <file>Images/SystemSetting.jpg</file>
+        <file>Images/Welcome.png</file>
+        <file>Images/程序图标.png</file>
+        <file>Images/logs.png</file>
+        <file>Images/logo.ico</file>
+    </qresource>
+</RCC>
